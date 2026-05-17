@@ -16,7 +16,7 @@ This is a simplified backend service for an AI-powered media processing platform
 
 1. Python 3.8+ installed.
 2. Redis installed and running.
-   - *Since Redis is not natively supported on Windows, it is recommended to use [Redis via WSL (Windows Subsystem for Linux)](https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-windows/) or use a third-party Windows port (like Memurai) or run it via Docker (if Docker was allowed, but since it's restricted in this assessment, WSL is the best approach).*
+   - *Since Redis is not natively supported on Windows, it is recommended to use [Redis via WSL (Windows Subsystem for Linux)](https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-windows/) or use a third-party Windows port (like Memurai) or run it via Docker ( WSL is the best approach).*
    - **Ensure Redis is running on `localhost:6379`.**
 
 ### Installation
