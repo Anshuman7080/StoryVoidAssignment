@@ -13,13 +13,13 @@ def process_media_task(self, task_id):
     task.save()
 
     try:
-        # Simulate processing delay
+      
         time.sleep(5)
         
-        # Simulate some logic based on input
+        
         input_data = task.input_data
         
-        # Simulate failure condition for testing
+       
         if input_data.get('simulate_error'):
             if self.request.retries < 2:
                 raise Exception("Simulated processing error. Will retry.")
